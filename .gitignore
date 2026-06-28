@@ -1,75 +1,31 @@
-# ========== Dependencies ==========
-node_modules/
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
+# 提交到git ignore，表示不受到git管理
+# Dependencies
+node_modules/   
 *.pyc
 __pycache__/
-*.pyo
-*.pyd
-.Python
 venv/
 env/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
 
-# ========== Build / Dist ==========
+# Build outputs
 dist/
 build/
-out/
 *.o
 *.so
 *.dll
-*.exe
-*.out
-*.app
-*.ipa
-*.apk
-*.dmg
-*.pkg
-*.deb
-*.rpm
 
-# ========== Environment / Secrets ==========
-.env
-.env.local
-.env.*.local
-*.pem
-*.key
-*.cert
-*.p12
-*.pfx
-
-# ========== IDE / Editor ==========
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
+
+# OS
 .DS_Store
 Thumbs.db
-*.bak
-*.tmp
-*.temp
 
-# ========== Logs ==========
+# Logs
 *.log
 logs/
-log/
 
-# ========== Cache ==========
-.cache/
-.parcel-cache/
-.next/
-.nuxt/
-.vuepress/dist/
-.serverless/
-
-# ========== Testing ==========
-coverage/
-.pytest_cache/
-htmlcov/
-
-# ========== WorkBuddy ==========
+# WorkBuddy
 .workbuddy/
