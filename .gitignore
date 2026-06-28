@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+*.pyc
+__pycache__/
+venv/
+env/
+
+# Build outputs
+dist/
+build/
+*.o
+*.so
+*.dll
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# WorkBuddy
+.workbuddy/
